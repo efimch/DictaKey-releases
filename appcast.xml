@@ -8,6 +8,16 @@
         <description>DictaKey macOS auto-update feed</description>
         <language>en</language>
         <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <sgolosaBuildDay>2026-12-09</sgolosaBuildDay>
+            <title>Version 1.2.4</title>
+            <pubDate>Wed, 09 Dec 2026 12:38:32 GMT</pubDate>
+            <sparkle:version>358</sparkle:version>
+            <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/efimch/DictaKey-releases/releases/tag/v1.2.4</sparkle:releaseNotesLink>
+            <enclosure sparkle:edSignature="qqV+i/mVqf3jWF9F+n/BDJEze6bgYZuW2xmBsoKbYUgkv9p4OUJcpcebCDMsxGmeNzhHY/CmMZw2cmWeJjsoDQ==" length="196918566" url="https://github.com/efimch/DictaKey-releases/releases/download/v1.2.4/Sgolosa-1.2.4.zip" type="application/octet-stream" />
+        </item>
+        <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <title>Version 1.2.4-beta.12</title>
             <sparkle:channel>beta</sparkle:channel>
             <pubDate>Tue, 08 Dec 2026 16:42:14 GMT</pubDate>
