@@ -9,6 +9,17 @@
         <language>en</language>
         <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
             <sgolosaBuildDay>2026-12-24</sgolosaBuildDay>
+            <title>Version 1.2.18-beta.1</title>
+            <sparkle:channel>beta</sparkle:channel>
+            <pubDate>Thu, 24 Dec 2026 12:12:18 GMT</pubDate>
+            <sparkle:version>514</sparkle:version>
+            <sparkle:shortVersionString>1.2.18-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/efimch/DictaKey-releases/releases/tag/v1.2.18-beta.1</sparkle:releaseNotesLink>
+            <enclosure sparkle:edSignature="+PE6km5ykw27uQ+/CS6fHg52w/BGe3srs3U8OoxeD7gjTuwDXr6I6ef/rFU9AfaUuQzkUMeSYHR9t55Q1zUdDg==" length="355030993" url="https://github.com/efimch/DictaKey-releases/releases/download/v1.2.18-beta.1/Sgolosa-1.2.18-beta.1.zip" type="application/octet-stream" />
+        </item>
+        <item xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+            <sgolosaBuildDay>2026-12-24</sgolosaBuildDay>
             <title>Version 1.2.17</title>
             <pubDate>Thu, 24 Dec 2026 11:41:32 GMT</pubDate>
             <sparkle:version>502</sparkle:version>
